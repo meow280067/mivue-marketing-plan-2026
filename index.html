@@ -1,0 +1,5270 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIVUE 年度行銷規劃 2026.5 – 2026.12</title>
+    <style>
+      :root {
+        --bg: #fbf5ea;
+        --bg-soft: #f5e8d4;
+        --bg-deeper: #ecddc4;
+        --primary: #6b4423;
+        --primary-dark: #4a2e1a;
+        --primary-mid: #8b5a3c;
+        --primary-light: #a47551;
+        --accent: #c8a87e;
+        --accent-soft: #dcc9a8;
+        --text: #2a1f15;
+        --text-soft: #5c4a38;
+        --text-mute: #8b7b68;
+        --line: #d4bfa4;
+        --highlight: #b8341b;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        background: #e8dcc4;
+        color: var(--text);
+        font-family:
+          "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui,
+          sans-serif;
+        font-weight: 400;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .deck {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 0;
+        gap: 30px;
+      }
+
+      .slide {
+        width: 1280px;
+        height: 720px;
+        background: var(--bg);
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 8px 28px rgba(74, 46, 26, 0.18);
+        border-radius: 6px;
+        padding: 64px 80px;
+        page-break-after: always;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .slide::after {
+        content: "MIVUE";
+        position: absolute;
+        top: 40px;
+        right: 64px;
+        font-family: "Inter", sans-serif;
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: 6px;
+        color: var(--primary);
+        border-bottom: 2px solid var(--primary);
+        padding-bottom: 4px;
+      }
+
+      .pagenum {
+        position: absolute;
+        bottom: 32px;
+        right: 64px;
+        font-size: 12px;
+        color: var(--text-mute);
+        letter-spacing: 2px;
+        font-family: "Inter", sans-serif;
+      }
+
+      .chapter-tag {
+        position: absolute;
+        bottom: 32px;
+        left: 80px;
+        font-size: 11px;
+        color: var(--text-mute);
+        letter-spacing: 2px;
+        font-weight: 500;
+      }
+
+      .h-eyebrow {
+        font-size: 13px;
+        letter-spacing: 1px;
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .h-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--primary-dark);
+        line-height: 1.3;
+        letter-spacing: 0.5px;
+        margin-bottom: 8px;
+      }
+      .h-sub {
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.6;
+        margin-bottom: 30px;
+        font-weight: 400;
+      }
+
+      .body-area {
+        flex: 1;
+      }
+
+      /* 封面 */
+      .cover {
+        background: linear-gradient(135deg, var(--bg) 0%, var(--bg-soft) 100%);
+        justify-content: center;
+        padding: 64px 96px;
+      }
+      .cover .deco-circle {
+        position: absolute;
+        right: -200px;
+        top: -100px;
+        width: 700px;
+        height: 700px;
+        background: radial-gradient(
+          circle,
+          var(--accent-soft) 0%,
+          transparent 70%
+        );
+        opacity: 0.6;
+        border-radius: 50%;
+        z-index: 0;
+      }
+      .cover .deco-arc {
+        position: absolute;
+        left: 80px;
+        bottom: 80px;
+        width: 80px;
+        height: 4px;
+        background: var(--primary);
+      }
+      .cover > * {
+        position: relative;
+        z-index: 1;
+      }
+      .cover .brand-mark {
+        font-size: 13px;
+        letter-spacing: 4px;
+        color: var(--primary);
+        margin-bottom: 28px;
+        font-weight: 600;
+      }
+      .cover h1 {
+        font-size: 60px;
+        font-weight: 800;
+        color: var(--primary-dark);
+        line-height: 1.15;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+      }
+      .cover .year {
+        font-family: "Inter", sans-serif;
+        font-size: 28px;
+        color: var(--primary);
+        font-weight: 600;
+        letter-spacing: 4px;
+        margin-bottom: 40px;
+      }
+      .cover .tagline {
+        font-size: 15px;
+        color: var(--text-soft);
+        letter-spacing: 1px;
+        line-height: 1.8;
+      }
+      .cover .meta {
+        position: absolute;
+        bottom: 80px;
+        left: 96px;
+        font-size: 12px;
+        color: var(--text-mute);
+        letter-spacing: 1px;
+        z-index: 2;
+      }
+
+      /* 概要四欄 */
+      .overview-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 18px;
+        margin-top: 12px;
+      }
+      .ov-card {
+        background: var(--white);
+        border-top: 4px solid var(--primary);
+        border-radius: 6px;
+        padding: 22px 20px;
+      }
+      .ov-card .num {
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+      }
+      .ov-card h4 {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--primary-dark);
+        margin-bottom: 8px;
+        line-height: 1.4;
+      }
+      .ov-card p {
+        font-size: 12px;
+        color: var(--text-soft);
+        line-height: 1.7;
+      }
+
+      /* 大數字統計卡 */
+      .stat-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+      }
+      .stat-card {
+        background: var(--white);
+        border-left: 3px solid var(--primary);
+        border-radius: 4px;
+        padding: 20px 22px;
+      }
+      .stat-card .num {
+        font-family: "Inter", sans-serif;
+        font-size: 40px;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .stat-card .num small {
+        font-size: 16px;
+        color: var(--primary-light);
+      }
+      .stat-card .lbl {
+        font-size: 12px;
+        color: var(--text-soft);
+        letter-spacing: 0.5px;
+      }
+
+      /* 時間軸 */
+      .timeline {
+        position: relative;
+        margin: 24px 0;
+        padding: 24px 0;
+      }
+      .timeline-line {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: var(--line);
+        transform: translateY(-50%);
+      }
+      .timeline-track {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+      }
+      .tnode {
+        flex: 1;
+        text-align: center;
+        position: relative;
+      }
+      .tnode .dot {
+        width: 16px;
+        height: 16px;
+        background: var(--white);
+        border: 3px solid var(--primary-light);
+        border-radius: 50%;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+      .tnode.major .dot {
+        width: 22px;
+        height: 22px;
+        background: var(--primary);
+        border-color: var(--primary-dark);
+        box-shadow: 0 0 0 5px rgba(107, 68, 35, 0.12);
+      }
+      .tnode .when {
+        font-family: "Inter", sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 8px;
+      }
+      .tnode .what {
+        font-size: 12px;
+        color: var(--text);
+        line-height: 1.5;
+        padding: 0 6px;
+      }
+      .tnode.major .what {
+        font-weight: 600;
+        color: var(--primary-dark);
+      }
+
+      /* 熱度地圖 */
+      .heatmap {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 4px;
+      }
+      .heatmap th {
+        font-family: "Inter", sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-mute);
+        padding: 6px;
+        text-align: center;
+      }
+      .heatmap td {
+        text-align: center;
+        padding: 12px 4px;
+        border-radius: 5px;
+        font-size: 11px;
+        color: var(--text);
+        line-height: 1.3;
+      }
+      .heatmap td.row-label {
+        text-align: left;
+        background: transparent;
+        font-weight: 600;
+        color: var(--primary-dark);
+        padding: 12px 6px;
+        font-size: 12px;
+      }
+      .heat-0 {
+        background: var(--bg-soft);
+        color: var(--text-mute);
+      }
+      .heat-1 {
+        background: var(--accent-soft);
+      }
+      .heat-2 {
+        background: var(--accent);
+        color: var(--primary-dark);
+        font-weight: 600;
+      }
+      .heat-3 {
+        background: var(--primary-light);
+        color: var(--white);
+        font-weight: 600;
+      }
+      .heat-4 {
+        background: var(--primary);
+        color: var(--white);
+        font-weight: 700;
+      }
+
+      /* 通路角色卡 */
+      .channel-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 14px;
+        margin-top: 16px;
+      }
+      .channel-card {
+        background: var(--white);
+        border-radius: 8px;
+        padding: 22px 18px;
+        text-align: center;
+        box-shadow: 0 2px 6px rgba(74, 46, 26, 0.05);
+      }
+      .channel-card.hero {
+        background: var(--primary);
+        color: var(--white);
+      }
+      .channel-card.hero .role {
+        color: var(--accent-soft);
+      }
+      .channel-card.hero .name {
+        color: var(--white);
+      }
+      .channel-card.hero .desc {
+        color: rgba(255, 255, 255, 0.85);
+      }
+      .channel-card.hero .pct {
+        color: var(--accent-soft);
+      }
+      .channel-card .role {
+        font-size: 11px;
+        letter-spacing: 1px;
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+      .channel-card .name {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--primary-dark);
+        margin-bottom: 8px;
+      }
+      .channel-card .desc {
+        font-size: 11px;
+        color: var(--text-soft);
+        line-height: 1.6;
+      }
+      .channel-card .pct {
+        font-family: "Inter", sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--primary);
+        margin-top: 10px;
+      }
+
+      /* SKU 三層 */
+      .tier-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 18px;
+        margin-top: 16px;
+      }
+      .tier {
+        background: var(--white);
+        border-radius: 10px;
+        padding: 26px 22px;
+        text-align: center;
+        border: 2px solid var(--bg-deeper);
+      }
+      .tier.featured {
+        border-color: var(--primary);
+        transform: translateY(-10px);
+        box-shadow: 0 8px 18px rgba(74, 46, 26, 0.1);
+      }
+      .tier-tag {
+        display: inline-block;
+        background: var(--bg-soft);
+        color: var(--primary);
+        font-size: 11px;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 12px;
+        letter-spacing: 1px;
+        margin-bottom: 12px;
+      }
+      .tier.featured .tier-tag {
+        background: var(--primary);
+        color: var(--white);
+      }
+      .tier h4 {
+        font-size: 19px;
+        color: var(--primary-dark);
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .tier .price {
+        font-family: "Inter", sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--primary);
+        margin: 10px 0;
+      }
+      .tier .scenario {
+        font-size: 12px;
+        color: var(--text-soft);
+        margin-bottom: 12px;
+      }
+      .tier .item {
+        font-size: 13px;
+        color: var(--text);
+        padding: 8px 0;
+        border-top: 1px dashed var(--line);
+        line-height: 1.5;
+      }
+
+      /* 快閃排程列 */
+      .popup-list {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        margin-top: 8px;
+      }
+      .popup-row {
+        display: grid;
+        grid-template-columns: 100px 1fr 100px;
+        gap: 16px;
+        align-items: center;
+        background: var(--white);
+        border-left: 3px solid var(--primary-light);
+        border-radius: 4px;
+        padding: 13px 18px;
+      }
+      .popup-row.hero {
+        border-left-width: 5px;
+        border-left-color: var(--primary-dark);
+        background: var(--bg-soft);
+      }
+      .popup-row .when {
+        font-family: "Inter", sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary);
+      }
+      .popup-row .where {
+        font-size: 14px;
+        color: var(--primary-dark);
+        font-weight: 700;
+      }
+      .popup-row .where small {
+        display: block;
+        font-size: 11px;
+        color: var(--text-soft);
+        font-weight: 400;
+        margin-top: 2px;
+      }
+      .popup-row .budget {
+        font-family: "Inter", sans-serif;
+        font-size: 12px;
+        color: var(--primary);
+        text-align: right;
+        font-weight: 600;
+      }
+
+      /* 重點活動頁 */
+      .hero-page {
+        background: linear-gradient(135deg, var(--bg) 0%, var(--bg-soft) 100%);
+      }
+      .hero-content {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 40px;
+        align-items: center;
+        flex: 1;
+      }
+      .hero-visual {
+        background: var(--primary);
+        border-radius: 12px;
+        padding: 36px;
+        color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-visual::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 220px;
+        height: 220px;
+        border: 2px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+      }
+      .hero-visual::after {
+        content: "";
+        position: absolute;
+        bottom: -100px;
+        left: -40px;
+        width: 200px;
+        height: 200px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 50%;
+      }
+      .hero-visual .label {
+        font-size: 11px;
+        letter-spacing: 1px;
+        color: var(--accent-soft);
+        margin-bottom: 14px;
+        font-weight: 600;
+      }
+      .hero-visual h2 {
+        font-size: 32px;
+        line-height: 1.2;
+        color: var(--white);
+        font-weight: 800;
+        margin-bottom: 18px;
+      }
+      .hero-visual .num-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        margin-top: 22px;
+      }
+      .hero-visual .num-cell .n {
+        font-family: "Inter", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--white);
+        line-height: 1;
+      }
+      .hero-visual .num-cell .l {
+        font-size: 11px;
+        color: var(--accent-soft);
+        margin-top: 4px;
+        letter-spacing: 0.5px;
+      }
+
+      /* 動線步驟 */
+      .icon-flow {
+        display: flex;
+        gap: 10px;
+        margin-top: 18px;
+        align-items: flex-start;
+      }
+      .icon-step {
+        flex: 1;
+        text-align: center;
+      }
+      .icon-step .ico-circle {
+        width: 60px;
+        height: 60px;
+        background: var(--white);
+        border: 2px solid var(--primary-light);
+        border-radius: 50%;
+        margin: 0 auto 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary);
+        font-family: "Inter", sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+      }
+      .icon-step.major .ico-circle {
+        background: var(--primary);
+        color: var(--white);
+        border-color: var(--primary-dark);
+      }
+      .icon-step h5 {
+        font-size: 13px;
+        color: var(--primary-dark);
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .icon-step p {
+        font-size: 11px;
+        color: var(--text-soft);
+        line-height: 1.5;
+      }
+      .icon-flow .arrow {
+        align-self: center;
+        padding-top: 16px;
+        color: var(--primary-light);
+        font-size: 18px;
+      }
+
+      /* CRM 區塊 */
+      .crm-diagram {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        margin-top: 14px;
+      }
+      .crm-block {
+        background: var(--white);
+        border-radius: 10px;
+        padding: 26px;
+      }
+      .crm-block h4 {
+        font-size: 17px;
+        color: var(--primary-dark);
+        margin-bottom: 4px;
+      }
+      .crm-block .desc {
+        font-size: 12px;
+        color: var(--text-soft);
+        margin-bottom: 16px;
+      }
+      .crm-list {
+        list-style: none;
+      }
+      .crm-list li {
+        display: flex;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px dashed var(--line);
+        font-size: 13px;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .crm-list li:last-child {
+        border-bottom: 0;
+      }
+      .crm-list li .num {
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        background: var(--bg-soft);
+        color: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 700;
+        font-family: "Inter", sans-serif;
+      }
+
+      /* 案例卡 */
+      .case-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 13px;
+        margin-top: 14px;
+      }
+      .case-card {
+        background: var(--white);
+        border-radius: 8px;
+        padding: 18px 16px;
+        border-top: 3px solid var(--primary);
+      }
+      .case-card.featured {
+        border-top-color: var(--primary-dark);
+        background: var(--bg-soft);
+      }
+      .case-card .src {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+      .case-card h5 {
+        font-size: 14px;
+        color: var(--primary-dark);
+        margin-bottom: 8px;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+      .case-card .takeaway {
+        font-size: 11px;
+        color: var(--text-soft);
+        line-height: 1.6;
+        border-top: 1px dashed var(--line);
+        padding-top: 10px;
+        margin-top: 10px;
+      }
+
+      /* 預算環形圖 */
+      .budget-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+        align-items: center;
+        margin-top: 18px;
+      }
+      .donut {
+        width: 300px;
+        height: 300px;
+        margin: 0 auto;
+        border-radius: 50%;
+        background: conic-gradient(
+          var(--primary) 0% 32%,
+          var(--primary-mid) 32% 54%,
+          var(--primary-light) 54% 90%,
+          var(--accent) 90% 100%
+        );
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .donut::before {
+        content: "";
+        position: absolute;
+        width: 190px;
+        height: 190px;
+        background: var(--bg);
+        border-radius: 50%;
+      }
+      .donut-center {
+        position: relative;
+        text-align: center;
+        z-index: 1;
+      }
+      .donut-center .total {
+        font-family: "Inter", sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        color: var(--primary-dark);
+        line-height: 1;
+      }
+      .donut-center .total small {
+        font-size: 16px;
+      }
+      .donut-center .lbl {
+        font-size: 11px;
+        color: var(--text-soft);
+        letter-spacing: 1px;
+        margin-top: 6px;
+      }
+      .legend {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .legend-row {
+        display: grid;
+        grid-template-columns: 16px 1fr 90px;
+        gap: 14px;
+        align-items: center;
+        padding: 8px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .legend-row .swatch {
+        width: 16px;
+        height: 16px;
+        border-radius: 3px;
+      }
+      .legend-row .name {
+        font-size: 14px;
+        color: var(--text);
+        font-weight: 600;
+      }
+      .legend-row .name small {
+        display: block;
+        font-size: 11px;
+        color: var(--text-soft);
+        font-weight: 400;
+        margin-top: 2px;
+      }
+      .legend-row .val {
+        font-family: "Inter", sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--primary);
+        text-align: right;
+      }
+
+      /* 風險表 */
+      .risk-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 14px;
+      }
+      .risk-card {
+        background: var(--white);
+        border-left: 3px solid var(--primary);
+        padding: 14px 18px;
+        border-radius: 4px;
+      }
+      .risk-card h5 {
+        font-size: 14px;
+        color: var(--primary-dark);
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .risk-card p {
+        font-size: 12px;
+        color: var(--text-soft);
+        line-height: 1.6;
+      }
+
+      /* 浮動目錄 */
+      .toc {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.96);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px 18px;
+        box-shadow: 0 4px 14px rgba(74, 46, 26, 0.15);
+        width: 220px;
+        z-index: 100;
+        transition: transform 0.3s ease;
+      }
+      .toc.collapsed {
+        transform: translateX(-240px);
+      }
+      .toc-toggle {
+        position: absolute;
+        right: -28px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: var(--primary);
+        color: var(--white);
+        border: none;
+        width: 28px;
+        height: 60px;
+        border-radius: 0 6px 6px 0;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      .toc h5 {
+        color: var(--primary-dark);
+        font-size: 12px;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+      }
+      .toc ol {
+        list-style: none;
+        counter-reset: tocitem;
+      }
+      .toc ol li {
+        counter-increment: tocitem;
+        padding: 5px 0;
+        cursor: pointer;
+        color: var(--text-soft);
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      .toc ol li::before {
+        content: counter(tocitem, decimal-leading-zero) " ";
+        color: var(--primary);
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        margin-right: 4px;
+      }
+      .toc ol li:hover {
+        color: var(--primary);
+      }
+
+      @media print {
+        html,
+        body {
+          background: var(--white);
+        }
+        .deck {
+          gap: 0;
+          padding: 0;
+        }
+        .slide {
+          box-shadow: none;
+          border-radius: 0;
+        }
+        .toc {
+          display: none;
+        }
+        @page {
+          size: 1280px 720px;
+          margin: 0;
+        }
+      }
+
+      strong {
+        color: var(--primary-dark);
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="toc" id="toc">
+      <h5>章節</h5>
+      <ol>
+        <li onclick="goto(1)">封面</li>
+        <li onclick="goto(2)">報告大綱</li>
+        <li onclick="goto(3)">規劃背景</li>
+        <li onclick="goto(4)">代言人活動規劃</li>
+        <li onclick="goto(5)">年度通路與檔期</li>
+        <li onclick="goto(6)">線上通路規劃</li>
+        <li onclick="goto(7)">LINE 禮物商品架構</li>
+        <li onclick="goto(8)">線下快閃排程</li>
+        <li onclick="goto(9)">重點活動規劃</li>
+        <li onclick="goto(10)">快閃店體驗動線</li>
+        <li onclick="goto('rd')">全年活動 Rundown</li>
+        <li onclick="goto('ms')">各檔期執行細則</li>
+        <li onclick="goto('618')">618 Rundown</li>
+        <li onclick="goto('summer')">夏日新品 Rundown</li>
+        <li onclick="goto('qixi')">七夕 Rundown</li>
+        <li onclick="goto('anniv')">周年慶 Rundown</li>
+        <li onclick="goto(11)">會員與私域經營</li>
+        <li onclick="goto(12)">韓國市場參考案例</li>
+        <li onclick="goto(13)">預算規劃</li>
+        <li onclick="goto(14)">預估效益</li>
+        <li onclick="goto(15)">執行風險與後續行動</li>
+      </ol>
+      <button
+        class="toc-toggle"
+        onclick="document.getElementById('toc').classList.toggle('collapsed')"
+      >
+        ‹
+      </button>
+    </nav>
+
+    <div class="deck">
+      <!-- p01 封面 -->
+      <section class="slide cover" id="s1">
+        <div class="deco-circle"></div>
+        <div class="deco-arc"></div>
+        <div class="brand-mark">韓妍美股份有限公司</div>
+        <h1>MIVUE 年度行銷規劃</h1>
+        <div class="year">2026.05 — 2026.12</div>
+        <div class="tagline">
+          線上電商通路、線下快閃活動、代言人專案、會員私域經營　|　四大主軸整合規劃
+        </div>
+        <div class="meta">提報日期　2026 / 05 / 05</div>
+        <div class="pagenum">01 / 21</div>
+      </section>
+
+      <!-- p02 報告大綱 -->
+      <section class="slide" id="s2">
+        <div class="h-eyebrow">報告大綱</div>
+        <div class="h-title">本份規劃涵蓋章節</div>
+        <div class="h-sub">
+          二十一頁完整版　|　涵蓋市場現況、通路規劃、代言人活動、檔期
+          Rundown、預算與預估效益
+        </div>
+
+        <div class="body-area">
+          <div class="overview-grid">
+            <div class="ov-card">
+              <div class="num">01 — 04</div>
+              <h4>規劃概述</h4>
+              <p>規劃背景、市場現況、代言人活動時程、年度通路與檔期配置</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">05 — 08</div>
+              <h4>通路規劃</h4>
+              <p>線上五通路任務分工、LINE 禮物商品架構、線下七場快閃年度排程</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">09 — 12</div>
+              <h4>活動執行</h4>
+              <p>
+                重點活動規劃、快閃店體驗動線、會員與私域經營、韓國市場參考案例
+              </p>
+            </div>
+            <div class="ov-card">
+              <div class="num">13 — 15</div>
+              <h4>預算與效益</h4>
+              <p>年度預算規劃、預估效益指標、執行風險與後續行動清單</p>
+            </div>
+          </div>
+
+          <div class="stat-grid" style="margin-top: 36px">
+            <div class="stat-card">
+              <div class="num">21<small>頁</small></div>
+              <div class="lbl">章節總數</div>
+            </div>
+            <div class="stat-card">
+              <div class="num">7<small>場</small></div>
+              <div class="lbl">線下快閃活動</div>
+            </div>
+            <div class="stat-card">
+              <div class="num">5<small>通路</small></div>
+              <div class="lbl">線上同步操作</div>
+            </div>
+            <div class="stat-card">
+              <div class="num">8<small>個月</small></div>
+              <div class="lbl">規劃時間區間</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">大綱</div>
+        <div class="pagenum">02 / 21</div>
+      </section>
+
+      <!-- p03 規劃背景 -->
+      <section class="slide" id="s3">
+        <div class="h-eyebrow">規劃背景</div>
+        <div class="h-title">市場現況與本年度規劃要點</div>
+        <div class="h-sub">
+          本份規劃以代言人專案為主軸，串接線上電商與線下快閃活動
+        </div>
+
+        <div class="body-area">
+          <div
+            style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px"
+          >
+            <div class="ov-card">
+              <div class="num">市場現況　01</div>
+              <h4>韓妝品牌持續進駐百貨快閃</h4>
+              <p>
+                2025
+                年下半年起，韓國品牌透過信義商圈百貨、忠孝商圈、誠品等通路進行兩週一檔的輪播快閃，已成為韓妝在台落地的主要操作模式。
+              </p>
+            </div>
+            <div class="ov-card">
+              <div class="num">市場現況　02</div>
+              <h4>LINE 禮物為節慶送禮主要通路</h4>
+              <p>
+                對標韓國 카카오 선물하기機制，LINE
+                禮物在母親節、七夕、聖誕、西洋情人節四檔為節慶送禮主要通路，相關商品營業額持續成長。
+              </p>
+            </div>
+            <div class="ov-card">
+              <div class="num">市場現況　03</div>
+              <h4>會員制度走向月度滾動評等</h4>
+              <p>
+                韓國 Olive Young 與 Musinsa Beauty 於 2025
+                年改版會員制度，將等級評等週期從半年至五年縮短為一個月至一年，提升會員操作彈性。
+              </p>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 28px;
+              background: var(--white);
+              border-radius: 8px;
+              padding: 24px 28px;
+            "
+          >
+            <div
+              style="
+                font-size: 13px;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 12px;
+              "
+            >
+              本年度規劃重點
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+                font-size: 13px;
+                color: var(--text);
+                line-height: 1.8;
+              "
+            >
+              <div>
+                <strong>一、</strong>Roundlab 已於 2026.5
+                簽訂金娜妍為台灣區代言人，棚拍預定於 7
+                月執行，主視覺與相關物料於 8 月起陸續發布。<br /><br />
+                <strong>二、</strong>線下快閃活動以 MIVUE
+                旗下四大主力品牌（Round
+                lab、Forment、OBgE、MEDITHERAPY）為主軸，其餘代理品牌配合曝光，全年規劃七場百貨與快閃檔期。
+              </div>
+              <div>
+                <strong>三、</strong
+                >線上以官網為主戰場，蝦皮商城、momo、Pinkoi、LINE
+                禮物為輔助通路，依各通路客群與毛利結構分配商品與檔期。<br /><br />
+                <strong>四、</strong>會員私域經營以 LINE 社群、LINE
+                官方帳號與官網會員系統為三大主軸，建立長期復購機制。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">規劃概述</div>
+        <div class="pagenum">03 / 21</div>
+      </section>
+
+      <!-- p04 代言人活動規劃 -->
+      <section class="slide" id="s4">
+        <div class="h-eyebrow">代言人活動規劃</div>
+        <div class="h-title">Roundlab × 金娜妍　全年活動時程</div>
+        <div class="h-sub">公開亮相主軸：9 月旗艦見面會、12 月聖誕周邊活動</div>
+
+        <div
+          class="body-area"
+          style="display: flex; flex-direction: column; justify-content: center"
+        >
+          <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-track">
+              <div class="tnode">
+                <div class="when">2026.05</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">合約簽訂</div>
+              </div>
+              <div class="tnode">
+                <div class="when">2026.06</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">
+                  前置作業<br />（攝影、造型、排程）
+                </div>
+              </div>
+              <div class="tnode">
+                <div class="when">2026.07</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">主視覺棚拍</div>
+              </div>
+              <div class="tnode">
+                <div class="when">2026.08</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">
+                  官網週年慶<br />快閃店進場
+                </div>
+              </div>
+              <div class="tnode major">
+                <div class="when">2026.09 中</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">
+                  公開亮相<br />見面會主場
+                </div>
+              </div>
+              <div class="tnode">
+                <div class="when">2026.12</div>
+                <div class="dot"></div>
+                <div class="what" style="margin-top: 14px">聖誕周邊活動</div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr 1fr;
+              gap: 18px;
+              margin-top: 36px;
+            "
+          >
+            <div class="ov-card">
+              <div class="num">第一階段　|　9 月中</div>
+              <h4>公開亮相主場</h4>
+              <p>
+                媒體記者會、見面會主場、合作 KOL 與 KOC 同步發佈，搭配新聞稿曝光
+              </p>
+            </div>
+            <div class="ov-card">
+              <div class="num">第二階段　|　12 月聖誕</div>
+              <h4>聖誕周邊活動</h4>
+              <p>配合聖誕節推出代言人周邊商品 / 限定贈品，搭配雙 12 線上銷售</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">規劃概述</div>
+        <div class="pagenum">04 / 21</div>
+      </section>
+
+      <!-- p05 年度通路與檔期 -->
+      <section class="slide" id="s5">
+        <div class="h-eyebrow">年度通路與檔期配置</div>
+        <div class="h-title">2026.05 – 2026.12 通路檔期表</div>
+        <div class="h-sub">六大通路 × 八個月　檔期分為四個強度級別</div>
+
+        <div class="body-area">
+          <table class="heatmap">
+            <thead>
+              <tr>
+                <th></th>
+                <th>5月</th>
+                <th>6月</th>
+                <th>7月</th>
+                <th>8月</th>
+                <th>9月</th>
+                <th>10月</th>
+                <th>11月</th>
+                <th>12月</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="row-label">官網</td>
+                <td class="heat-0">—</td>
+                <td class="heat-1">618</td>
+                <td class="heat-1">夏季新品</td>
+                <td class="heat-1">七夕</td>
+                <td class="heat-2">中秋</td>
+                <td class="heat-2">周年慶</td>
+                <td class="heat-3">雙11</td>
+                <td class="heat-3">聖誕</td>
+              </tr>
+              <tr>
+                <td class="row-label">蝦皮</td>
+                <td class="heat-0">—</td>
+                <td class="heat-3">6.18 / 夏季新品</td>
+                <td class="heat-2">夏季新品</td>
+                <td class="heat-2">七夕</td>
+                <td class="heat-0">—</td>
+                <td class="heat-3">周年慶</td>
+                <td class="heat-4">11.11</td>
+                <td class="heat-4">12.12</td>
+              </tr>
+              <tr>
+                <td class="row-label">momo</td>
+                <td class="heat-0">—</td>
+                <td class="heat-4">618 美妝日</td>
+                <td class="heat-1">防曬館</td>
+                <td class="heat-1">七夕館</td>
+                <td class="heat-1">99</td>
+                <td class="heat-2">10/10</td>
+                <td class="heat-3">雙11</td>
+                <td class="heat-2">雙12</td>
+              </tr>
+              <tr>
+                <td class="row-label">LINE 禮物</td>
+                <td class="heat-0">—</td>
+                <td class="heat-1">父親節</td>
+                <td class="heat-1">出國送禮</td>
+                <td class="heat-3">七夕</td>
+                <td class="heat-2">中秋</td>
+                <td class="heat-1">周年慶</td>
+                <td class="heat-2">雙11</td>
+                <td class="heat-4">聖誕</td>
+              </tr>
+              <tr>
+                <td class="row-label">Pinkoi</td>
+                <td class="heat-0">—</td>
+                <td class="heat-0">—</td>
+                <td class="heat-0">—</td>
+                <td class="heat-2">七夕</td>
+                <td class="heat-0">—</td>
+                <td class="heat-0">—</td>
+                <td class="heat-0">—</td>
+                <td class="heat-3">聖誕</td>
+              </tr>
+              <tr>
+                <td class="row-label">線下快閃</td>
+                <td class="heat-2">板橋遠百</td>
+                <td class="heat-2">中友 / 新板 / ATT</td>
+                <td class="heat-2">中友 / 新板 / ATT</td>
+                <td class="heat-3">SOGO + 南西小仙島</td>
+                <td class="heat-4">見面會主場</td>
+                <td class="heat-1">ATT 持續</td>
+                <td class="heat-1">ATT 持續</td>
+                <td class="heat-3">京站 + ATT 結束</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div
+            style="
+              margin-top: 18px;
+              display: flex;
+              gap: 24px;
+              font-size: 11px;
+              color: var(--text-soft);
+            "
+          >
+            <div style="display: flex; align-items: center; gap: 6px">
+              <span
+                style="
+                  width: 14px;
+                  height: 14px;
+                  background: var(--primary);
+                  border-radius: 3px;
+                "
+              ></span
+              >第一級檔期
+            </div>
+            <div style="display: flex; align-items: center; gap: 6px">
+              <span
+                style="
+                  width: 14px;
+                  height: 14px;
+                  background: var(--primary-light);
+                  border-radius: 3px;
+                "
+              ></span
+              >第二級檔期
+            </div>
+            <div style="display: flex; align-items: center; gap: 6px">
+              <span
+                style="
+                  width: 14px;
+                  height: 14px;
+                  background: var(--accent);
+                  border-radius: 3px;
+                "
+              ></span
+              >第三級檔期
+            </div>
+            <div style="display: flex; align-items: center; gap: 6px">
+              <span
+                style="
+                  width: 14px;
+                  height: 14px;
+                  background: var(--accent-soft);
+                  border-radius: 3px;
+                "
+              ></span
+              >輕度曝光
+            </div>
+            <div style="display: flex; align-items: center; gap: 6px">
+              <span
+                style="
+                  width: 14px;
+                  height: 14px;
+                  background: var(--bg-soft);
+                  border-radius: 3px;
+                "
+              ></span
+              >未操作
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">規劃概述</div>
+        <div class="pagenum">05 / 21</div>
+      </section>
+
+      <!-- p06 線上通路規劃 -->
+      <section class="slide" id="s6">
+        <div class="h-eyebrow">線上通路規劃</div>
+        <div class="h-title">五通路任務分工</div>
+        <div class="h-sub">依各通路客群屬性與毛利結構配置商品、定價與檔期</div>
+
+        <div
+          class="body-area"
+          style="display: flex; flex-direction: column; justify-content: center"
+        >
+          <div class="channel-grid">
+            <div class="channel-card hero">
+              <div class="role">主戰場</div>
+              <div class="name">官網</div>
+              <div class="desc">會員等級制度<br />每月 10 日 MIVUE Day</div>
+              <div class="pct">35%</div>
+            </div>
+            <div class="channel-card">
+              <div class="role">流量通路</div>
+              <div class="name">蝦皮商城</div>
+              <div class="desc">月對日品牌日<br />直播 + CPAS 廣告</div>
+              <div class="pct">25%</div>
+            </div>
+            <div class="channel-card">
+              <div class="role">送禮通路</div>
+              <div class="name">LINE 禮物</div>
+              <div class="desc">三層 SKU 商品架構<br />送禮對象分層</div>
+              <div class="pct">15%</div>
+            </div>
+            <div class="channel-card">
+              <div class="role">家庭客群</div>
+              <div class="name">momo</div>
+              <div class="desc">主婦客群<br />館長精選 / 618 美妝日</div>
+              <div class="pct">15%</div>
+            </div>
+            <div class="channel-card">
+              <div class="role">禮盒專區</div>
+              <div class="name">Pinkoi</div>
+              <div class="desc">節慶禮盒 SKU<br />客製刻字</div>
+              <div class="pct">10%</div>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 32px;
+              padding: 20px 28px;
+              background: var(--white);
+              border-radius: 8px;
+              display: grid;
+              grid-template-columns: auto 1fr;
+              gap: 24px;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                font-family: &quot;Inter&quot;, sans-serif;
+                font-size: 34px;
+                font-weight: 700;
+                color: var(--primary);
+                line-height: 1;
+              "
+            >
+              500<small style="font-size: 18px">萬</small>
+            </div>
+            <div>
+              <div
+                style="
+                  font-size: 14px;
+                  color: var(--primary-dark);
+                  font-weight: 700;
+                "
+              >
+                線上五通路年度 GMV 目標
+              </div>
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--text-soft);
+                  margin-top: 4px;
+                "
+              >
+                廣告投放以官網（SHOPLINE）為主軸，搭配蝦皮
+                CPAS、Meta、Google、LINE 廣告同步操作
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">通路規劃</div>
+        <div class="pagenum">06 / 21</div>
+      </section>
+
+      <!-- p07 LINE 禮物 -->
+      <section class="slide" id="s7">
+        <div class="h-eyebrow">LINE 禮物商品架構</div>
+        <div class="h-title">三層商品架構與節慶檔期</div>
+        <div class="h-sub">
+          依送禮對象區分三個價位帶，搭配自選規格降低送錯風險
+        </div>
+
+        <div class="body-area">
+          <div class="tier-grid">
+            <div class="tier">
+              <span class="tier-tag">第一層</span>
+              <h4>心意組</h4>
+              <div class="price">NT$ 1,000 – 1,500</div>
+              <div class="scenario">閨蜜、生日、感謝禮</div>
+              <div class="item">明星商品 + 面膜組</div>
+              <div class="item">入門送禮款</div>
+            </div>
+            <div class="tier featured">
+              <span class="tier-tag">第二層　主推</span>
+              <h4>真心組</h4>
+              <div class="price">NT$ 1,500 – 2,500</div>
+              <div class="scenario">重要朋友、節慶送禮</div>
+              <div class="item">精華 + 面膜 + 限定贈品</div>
+              <div class="item">客單甜蜜點 NT$ 1,300，節慶主推</div>
+            </div>
+            <div class="tier">
+              <span class="tier-tag">第三層</span>
+              <h4>VIP 組</h4>
+              <div class="price">NT$ 3,000 +</div>
+              <div class="scenario">長輩、主管、客戶</div>
+              <div class="item">主打商品四件全套組</div>
+              <div class="item">客單拉抬，節慶限量</div>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 26px;
+              display: grid;
+              grid-template-columns: 1fr 1fr 1fr;
+              gap: 14px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-radius: 6px;
+                padding: 14px 16px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 6px;
+                "
+              >
+                五大主推檔期
+              </div>
+              <div
+                style="font-size: 13px; color: var(--text); line-height: 1.7"
+              >
+                母親節、周年慶、雙 11、雙 12、聖誕節
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-radius: 6px;
+                padding: 14px 16px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 6px;
+                "
+              >
+                通路連動
+              </div>
+              <div
+                style="font-size: 13px; color: var(--text); line-height: 1.7"
+              >
+                與官網、蝦皮商城同步上架，五大檔期主推第二層真心組
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-radius: 6px;
+                padding: 14px 16px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 6px;
+                "
+              >
+                自選規格
+              </div>
+              <div
+                style="font-size: 13px; color: var(--text); line-height: 1.7"
+              >
+                同價自選色號、香氣、尺寸，降低送錯風險
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">通路規劃</div>
+        <div class="pagenum">07 / 21</div>
+      </section>
+
+      <!-- p08 線下快閃排程 -->
+      <section class="slide" id="s8">
+        <div class="h-eyebrow">線下快閃年度排程</div>
+        <div class="h-title">線下八場快閃活動規劃</div>
+        <div class="h-sub">
+          四大主力品牌：Round
+          lab、Forment、OBgE、MEDITHERAPY　|　旗艦戰役為中山站旗艦店金娜妍見面會
+        </div>
+
+        <div class="body-area">
+          <div class="popup-list">
+            <div class="popup-row">
+              <div class="when">2026.05</div>
+              <div class="where">
+                板橋遠百<small>母親節護膚禮盒櫃　|　客製刻字服務</small>
+              </div>
+              <div class="budget">40 – 60 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.06 – 08</div>
+              <div class="where">
+                台中中友<small>夏季新品 + 防曬主題（三個月長線）</small>
+              </div>
+              <div class="budget">80 – 120 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.06 – 08</div>
+              <div class="where">
+                新板誠品<small>夏季新品 + 防曬主題（三個月長線）</small>
+              </div>
+              <div class="budget">60 – 90 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.06.15 – 12.15</div>
+              <div class="where">
+                台北 ATT 4 Fun<small>半年長線櫃位　|　跨檔期持續曝光</small>
+              </div>
+              <div class="budget">100 – 150 萬</div>
+            </div>
+            <div class="popup-row hero">
+              <div class="when">2026.07 – 09</div>
+              <div class="where">
+                中山站 MIVUE 旗艦店<small
+                  >★ Roundlab × 金娜妍見面會（旗艦戰役）</small
+                >
+              </div>
+              <div class="budget">80 – 120 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.08</div>
+              <div class="where">
+                忠孝 SOGO<small>七夕主題快閃　|　Forment、OBgE 唇釉主推</small>
+              </div>
+              <div class="budget">50 – 70 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.08</div>
+              <div class="where">
+                南西誠品 × 小仙島<small>七夕主題 IP 聯名快閃</small>
+              </div>
+              <div class="budget">50 – 70 萬</div>
+            </div>
+            <div class="popup-row">
+              <div class="when">2026.11 – 12</div>
+              <div class="where">
+                台北京站<small>雙 12 + 聖誕限定打卡牆</small>
+              </div>
+              <div class="budget">60 – 90 萬</div>
+            </div>
+          </div>
+
+          <div
+            style="margin-top: 14px; font-size: 11px; color: var(--text-soft)"
+          >
+            備註：粗框列為旗艦戰役，於中山站 MIVUE
+            旗艦店執行金娜妍見面會。其餘七場為配合既定百貨檔期之常規快閃；ATT
+            為半年長線櫃位、跨檔期持續曝光。
+          </div>
+        </div>
+
+        <div class="chapter-tag">通路規劃</div>
+        <div class="pagenum">08 / 21</div>
+      </section>
+
+      <!-- p09 重點活動 -->
+      <section class="slide hero-page" id="s9">
+        <div class="h-eyebrow">重點活動規劃</div>
+        <div class="h-title">Roundlab × 金娜妍見面會</div>
+        <div class="h-sub">
+          2026.07 籌備、09 執行（活動約一個月）　|　預估營業額 NT$ 250 – 350 萬
+        </div>
+
+        <div class="hero-content">
+          <div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 14px;
+                margin-bottom: 18px;
+              "
+            >
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 8px;
+                  padding: 16px 18px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--primary);
+                    letter-spacing: 1px;
+                    margin-bottom: 6px;
+                    font-weight: 600;
+                  "
+                >
+                  場地
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                  "
+                >
+                  中山站 MIVUE 旗艦店
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  自有店面，無百貨抽成；可彈性場佈與動線設計
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 8px;
+                  padding: 16px 18px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--primary);
+                    letter-spacing: 1px;
+                    margin-bottom: 6px;
+                    font-weight: 600;
+                  "
+                >
+                  期間
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                  "
+                >
+                  約一個月
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  8 月籌備進場，9 月開幕活動
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 8px;
+                  padding: 16px 18px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--primary);
+                    letter-spacing: 1px;
+                    margin-bottom: 6px;
+                    font-weight: 600;
+                  "
+                >
+                  限定組合
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                  "
+                >
+                  限定組合
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  組合內容、售價與數量後續商議
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 8px;
+                  padding: 16px 18px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--primary);
+                    letter-spacing: 1px;
+                    margin-bottom: 6px;
+                    font-weight: 600;
+                  "
+                >
+                  活動安排
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                  "
+                >
+                  活動安排
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  具體場次與內容後續商議
+                </div>
+              </div>
+            </div>
+
+            <div
+              style="
+                background: var(--white);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--primary);
+                  letter-spacing: 1px;
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                媒體與內容配置
+              </div>
+              <div
+                style="font-size: 13px; color: var(--text); line-height: 1.7"
+              >
+                頭部 KOL 1 位、腰部 KOL 5 位、KOC 30 位　|　新聞稿 5 – 10 篇<br />
+                Threads、Dcard 同步鋪文，IG 廣告於開幕前後集中投放
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="label">活動指標</div>
+            <h2>Roundlab<br />見面會</h2>
+            <div
+              style="
+                font-size: 13px;
+                color: var(--accent-soft);
+                letter-spacing: 1px;
+              "
+            >
+              2026.07 – 09
+            </div>
+
+            <div class="num-row">
+              <div class="num-cell">
+                <div class="n">300<small>萬</small></div>
+                <div class="l">預估營業額</div>
+              </div>
+              <div class="num-cell">
+                <div class="n">3<small>萬</small></div>
+                <div class="l">到店人流</div>
+              </div>
+              <div class="num-cell">
+                <div class="n">30<small>位</small></div>
+                <div class="l">KOL + KOC</div>
+              </div>
+              <div class="num-cell">
+                <div class="n">10<small>篇</small></div>
+                <div class="l">媒體新聞稿</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">09 / 21</div>
+      </section>
+
+      <!-- p10 快閃店體驗動線 -->
+      <section class="slide" id="s10">
+        <div class="h-eyebrow">快閃店體驗動線</div>
+        <div class="h-title">七階段消費者旅程</div>
+        <div class="h-sub">參考韓國同類型快閃店動線設計　|　每場快閃通用</div>
+
+        <div
+          class="body-area"
+          style="display: flex; flex-direction: column; justify-content: center"
+        >
+          <div class="icon-flow">
+            <div class="icon-step major">
+              <div class="ico-circle">01</div>
+              <h5>加 LINE 抽獎</h5>
+              <p>掃 QR 加好友<br />入場禮兌換</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step">
+              <div class="ico-circle">02</div>
+              <h5>肌膚診斷</h5>
+              <p>投票牆收集<br />會員標籤</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step">
+              <div class="ico-circle">03</div>
+              <h5>產品試用</h5>
+              <p>五大試用站<br />每站可領樣品</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step">
+              <div class="ico-circle">04</div>
+              <h5>品牌諮詢站</h5>
+              <p>四大品牌風格<br />專人介紹推薦</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step">
+              <div class="ico-circle">05</div>
+              <h5>DIY 體驗</h5>
+              <p>滿 1,500 贈品<br />客製化體驗</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step major">
+              <div class="ico-circle">06</div>
+              <h5>滿額贈品</h5>
+              <p>四階梯度<br />贈品設計</p>
+            </div>
+            <div class="arrow">→</div>
+            <div class="icon-step">
+              <div class="ico-circle">07</div>
+              <h5>打卡留念</h5>
+              <p>代言人牆<br />拍貼機</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 36px">
+            <div
+              style="
+                font-size: 13px;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 10px;
+              "
+            >
+              滿額贈品階梯設定
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                gap: 14px;
+              "
+            >
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 6px;
+                  padding: 14px 16px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: var(--primary);
+                  "
+                >
+                  NT$ 1,500
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  MIVUE 限定手拿鏡
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 6px;
+                  padding: 14px 16px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: var(--primary);
+                  "
+                >
+                  NT$ 2,500
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  娃娃玩偶 + 環保袋
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-radius: 6px;
+                  padding: 14px 16px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: var(--primary);
+                  "
+                >
+                  NT$ 5,000
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    margin-top: 4px;
+                  "
+                >
+                  韓國原裝公關禮盒
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--bg-soft);
+                  border-radius: 6px;
+                  padding: 14px 16px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                  "
+                >
+                  NT$ 10,000
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 600;
+                    margin-top: 4px;
+                  "
+                >
+                  親簽小卡 + 拍立得券
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">10 / 21</div>
+      </section>
+
+      <!-- p11 全年活動 Rundown -->
+      <section class="slide" id="srd">
+        <div class="h-eyebrow">全年活動 Rundown</div>
+        <div class="h-title">活動籌備時程與通用準備清單</div>
+        <div class="h-sub">
+          旗艦戰役 8 週前置 + 六場百貨快閃通用準備 + 中山旗艦店裝潢與商品配置
+        </div>
+
+        <div class="body-area">
+          <!-- 上半：旗艦戰役 5 階段 -->
+          <div style="margin-bottom: 18px">
+            <div
+              style="
+                font-size: 13px;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 10px;
+                letter-spacing: 0.5px;
+              "
+            >
+              ① 旗艦戰役 Rundown — 中山站金娜妍見面會
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 10px;
+              "
+            >
+              <div
+                style="
+                  background: var(--white);
+                  border-top: 3px solid var(--primary-light);
+                  border-radius: 6px;
+                  padding: 14px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: var(--primary);
+                    margin-bottom: 4px;
+                  "
+                >
+                  W-8 ~ W-7
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                    margin-bottom: 6px;
+                  "
+                >
+                  規劃期
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    line-height: 1.55;
+                  "
+                >
+                  場地確認、活動概念定案、KV brief、限定組合企劃
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-top: 3px solid var(--primary-light);
+                  border-radius: 6px;
+                  padding: 14px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: var(--primary);
+                    margin-bottom: 4px;
+                  "
+                >
+                  W-7 ~ W-4
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                    margin-bottom: 6px;
+                  "
+                >
+                  製作期
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    line-height: 1.55;
+                  "
+                >
+                  棚拍、主視覺設計、限定組合製作、贈品採購
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-top: 3px solid var(--primary-light);
+                  border-radius: 6px;
+                  padding: 14px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: var(--primary);
+                    margin-bottom: 4px;
+                  "
+                >
+                  W-4 ~ W-2
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                    margin-bottom: 6px;
+                  "
+                >
+                  預熱期
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    line-height: 1.55;
+                  "
+                >
+                  媒體邀約、KOL/KOC 鋪文、社群預告、預售開放
+                </div>
+              </div>
+              <div
+                style="
+                  background: #fbe9e5;
+                  border-top: 3px solid var(--highlight);
+                  border-radius: 6px;
+                  padding: 14px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: var(--highlight);
+                    margin-bottom: 4px;
+                  "
+                >
+                  W-2 ~ W+1
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                    margin-bottom: 6px;
+                  "
+                >
+                  執行期
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    line-height: 1.55;
+                  "
+                >
+                  現場搭建、開幕主場、二度現身、收尾活動三波流量峰
+                </div>
+              </div>
+              <div
+                style="
+                  background: var(--white);
+                  border-top: 3px solid var(--primary-light);
+                  border-radius: 6px;
+                  padding: 14px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: var(--primary);
+                    margin-bottom: 4px;
+                  "
+                >
+                  W+2 ~ W+3
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 700;
+                    color: var(--primary-dark);
+                    margin-bottom: 6px;
+                  "
+                >
+                  結案期
+                </div>
+                <div
+                  style="
+                    font-size: 11px;
+                    color: var(--text-soft);
+                    line-height: 1.55;
+                  "
+                >
+                  拆場、KOL/KOC 結算、媒體成效統計、結案報告
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 下半：通用準備清單 -->
+          <div>
+            <div
+              style="
+                font-size: 13px;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 10px;
+                letter-spacing: 0.5px;
+              "
+            >
+              ② 快閃店與實體店通用準備清單（六大維度）
+            </div>
+            <table
+              style="
+                width: 100%;
+                border-collapse: separate;
+                border-spacing: 3px;
+              "
+            >
+              <thead>
+                <tr>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                      width: 78px;
+                    "
+                  >
+                    維度
+                  </th>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                    "
+                  >
+                    8–12 週前
+                  </th>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                    "
+                  >
+                    4–8 週前
+                  </th>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                    "
+                  >
+                    1–4 週前
+                  </th>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                    "
+                  >
+                    開檔週
+                  </th>
+                  <th
+                    style="
+                      background: var(--primary);
+                      color: var(--white);
+                      font-size: 11px;
+                      padding: 8px 10px;
+                      text-align: left;
+                    "
+                  >
+                    收尾
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    場地
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    場勘、簽約
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    平面圖、施工排程
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    進場施工、動線測試
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    開幕、營運
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    拆場、清點
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    商品
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    SKU 規劃、庫存盤點
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    商品到位、定價
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    陳列排版、限定組合
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    補貨
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    庫存出貨
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    人員
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    招募、教育訓練
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    排班、制服
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    演練、彩排
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    上線執行
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    結算、回饋
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    贈品
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    設計（手拿鏡、玩偶、環保袋）、採購
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    贈品到位
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    包裝完成
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    依階梯發放
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    盤點剩餘
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    宣傳
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    內容企劃、KOC 名單
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    邀約、簽約
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    預熱發文、社群預告
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    開幕直播、新聞稿
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    結案稿、UGC 統整
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="
+                      background: var(--bg-soft);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                      color: var(--primary-dark);
+                      font-weight: 700;
+                    "
+                  >
+                    數據
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    KPI 設定、追蹤指標
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    POS / LINE OA 串接
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    工具上線測試
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    每日數據蒐集
+                  </td>
+                  <td
+                    style="
+                      background: var(--white);
+                      padding: 8px 10px;
+                      font-size: 11px;
+                    "
+                  >
+                    結案報告產出
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">11 / 21</div>
+      </section>
+
+      <!-- p12 各檔期執行細則 -->
+      <section class="slide" id="smilestones">
+        <div class="h-eyebrow">各檔期執行細則</div>
+        <div class="h-title">七個檔期 × 主打品項 × 動作 × 強度</div>
+        <div class="h-sub">
+          依季度推進主打品項類別，預算強度依檔期重要性分為低 / 中 / 中高 /
+          高（旗艦）四級
+        </div>
+
+        <div class="body-area">
+          <table
+            style="width: 100%; border-collapse: separate; border-spacing: 3px"
+          >
+            <thead>
+              <tr>
+                <th
+                  style="
+                    background: var(--primary);
+                    color: var(--white);
+                    font-size: 11px;
+                    padding: 8px 10px;
+                    text-align: left;
+                    width: 80px;
+                  "
+                >
+                  月份
+                </th>
+                <th
+                  style="
+                    background: var(--primary);
+                    color: var(--white);
+                    font-size: 11px;
+                    padding: 8px 10px;
+                    text-align: left;
+                    width: 130px;
+                  "
+                >
+                  主檔期
+                </th>
+                <th
+                  style="
+                    background: var(--primary);
+                    color: var(--white);
+                    font-size: 11px;
+                    padding: 8px 10px;
+                    text-align: left;
+                    width: 160px;
+                  "
+                >
+                  主打品項
+                </th>
+                <th
+                  style="
+                    background: var(--primary);
+                    color: var(--white);
+                    font-size: 11px;
+                    padding: 8px 10px;
+                    text-align: left;
+                  "
+                >
+                  主要動作（線上 + 線下）
+                </th>
+                <th
+                  style="
+                    background: var(--primary);
+                    color: var(--white);
+                    font-size: 11px;
+                    padding: 8px 10px;
+                    text-align: center;
+                    width: 90px;
+                  "
+                >
+                  預算強度
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.06
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  官網週年慶 + 6.18
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  身體護理 + 防曬 / 控油
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  蝦皮 6.18 主推、夏季新品上架、中友 / 新板開檔、ATT 6/15 起跑
+                </td>
+                <td
+                  style="
+                    background: var(--primary-light);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--white);
+                    font-weight: 700;
+                  "
+                >
+                  中高
+                </td>
+              </tr>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.07
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  暑假 + 棚拍
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  防曬美白 / 控油 / 抗汗
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  代言人棚拍執行、KV 完成、夏季新品延伸、中友 / 新板 / ATT 持續
+                </td>
+                <td
+                  style="
+                    background: var(--accent);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  中
+                </td>
+              </tr>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.08
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  七夕
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  防曬 / 控油 / 曬後降溫
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  蝦皮七夕、LINE 禮物七夕、SOGO + 南西誠品 × 小仙島聯名快閃
+                </td>
+                <td
+                  style="
+                    background: var(--primary-light);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--white);
+                    font-weight: 700;
+                  "
+                >
+                  中高
+                </td>
+              </tr>
+              <tr style="background: #fbe9e5">
+                <td
+                  style="
+                    background: #fbe9e5;
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--highlight);
+                    font-weight: 700;
+                  "
+                >
+                  2026.09
+                </td>
+                <td
+                  style="
+                    background: #fbe9e5;
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  中秋 + 旗艦戰役
+                </td>
+                <td
+                  style="
+                    background: #fbe9e5;
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  換季保養 / 純淨溫和
+                </td>
+                <td
+                  style="
+                    background: #fbe9e5;
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  ★ 中山旗艦店金娜妍見面會、媒體記者會、線上集中投放、KOL/KOC
+                  矩陣
+                </td>
+                <td
+                  style="
+                    background: var(--primary);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--white);
+                    font-weight: 700;
+                  "
+                >
+                  高（旗艦）
+                </td>
+              </tr>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.10
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  官網週年慶 + 百貨
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  換季保養 / 純淨溫和
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  蝦皮周年慶、官網周年慶、ATT 持續、會員 VIP 預購
+                </td>
+                <td
+                  style="
+                    background: var(--accent);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  中
+                </td>
+              </tr>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.11
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  雙 11
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  保濕 / 滋潤保養
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  蝦皮 11.11、線上廣告高峰、CPAS 加碼、ATT 持續、LINE 禮物雙 11
+                </td>
+                <td
+                  style="
+                    background: var(--primary-light);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--white);
+                    font-weight: 700;
+                  "
+                >
+                  中高
+                </td>
+              </tr>
+              <tr>
+                <td
+                  style="
+                    background: var(--bg-soft);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    color: var(--primary-dark);
+                    font-weight: 700;
+                  "
+                >
+                  2026.12
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  雙 12 + 聖誕周邊
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  保濕 / 滋潤保養
+                </td>
+                <td
+                  style="
+                    background: var(--white);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                  "
+                >
+                  蝦皮 12.12、LINE 禮物聖誕、京站快閃、代言人聖誕周邊出貨
+                </td>
+                <td
+                  style="
+                    background: var(--primary);
+                    padding: 8px 10px;
+                    font-size: 11px;
+                    text-align: center;
+                    color: var(--white);
+                    font-weight: 700;
+                  "
+                >
+                  高
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div
+            style="
+              margin-top: 14px;
+              font-size: 11px;
+              color: var(--text-soft);
+              line-height: 1.6;
+            "
+          >
+            備註：低＝&lt; 10 萬（純線上推播）；中＝15–30 萬；中高＝30–50
+            萬；高＝50 萬以上（旗艦戰役 80–120
+            萬）。各檔期實際金額依當月需求滾動調整，以年度總預算 NT$ 500
+            萬為上限。
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">12 / 21</div>
+      </section>
+
+      <!-- p13 618 行銷活動 Rundown -->
+      <section class="slide" id="s618">
+        <div class="h-eyebrow">行銷活動 Rundown</div>
+        <div class="h-title">618 年中慶</div>
+        <div class="h-sub">
+          2026.06.01 – 06.30　|　官網週年慶 + 蝦皮 6.18　|　預估營業額 NT$ 100 –
+          150 萬
+        </div>
+
+        <div class="body-area">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 12px;
+            "
+          >
+            <div class="ov-card">
+              <div class="num">客群</div>
+              <h4 style="font-size: 14px">25–40 女性</h4>
+              <p style="font-size: 11px">蝦皮重度用戶、家庭主婦、會員核心</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主檔期</div>
+              <h4 style="font-size: 14px">蝦皮 6.18</h4>
+              <p style="font-size: 11px">官網週年慶、夏日新品上市同步</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主打品項</div>
+              <h4 style="font-size: 14px">身體護理 + 防曬 / 控油</h4>
+              <p style="font-size: 11px">夏日新品全四大品牌主推</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">預算強度</div>
+              <h4 style="font-size: 14px">中高 / 30–50 萬</h4>
+              <p style="font-size: 11px">官網廣告增量 + KOC + 蝦皮活動費</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              font-size: 13px;
+              color: var(--primary);
+              font-weight: 600;
+              margin: 18px 0 10px;
+              letter-spacing: 0.5px;
+            "
+          >
+            執行時程（4 階段）
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                5/15 – 5/31
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                籌備期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                SKU 確認、定價策略、新品 KV 製作、蝦皮 banner 申請
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                6/1 – 6/14
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                預熱期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                蝦皮 banner 上架、KOC 鋪文 10 篇、LINE OA 推播、官網 EDM
+              </div>
+            </div>
+            <div
+              style="
+                background: #fbe9e5;
+                border-top: 3px solid var(--highlight);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--highlight);
+                  margin-bottom: 4px;
+                "
+              >
+                6/15 – 6/22
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                高峰期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                6.18 直播主推、限時下殺、CPAS 廣告高峰、會員加碼
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                6/23 – 6/30
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                收尾期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                成效收集、會員加碼券、滯銷品銷庫、結案分析
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 14px;
+              margin-top: 18px;
+            "
+          >
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線上動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                蝦皮 6.18 站內活動 + 官網週年慶 banner + LINE 禮物 e-Gift +
+                蝦皮直播首檔 + Meta CPAS 廣告增量
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線下動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                台中中友（6/1 起）+ 新板誠品（6/4 起）+ 台北 ATT（6/15
+                起）三場百貨同步開檔，主推夏日新品
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">13 / 21</div>
+      </section>
+
+      <!-- p14 夏日新品上市 Rundown -->
+      <section class="slide" id="ssummer">
+        <div class="h-eyebrow">行銷活動 Rundown</div>
+        <div class="h-title">夏日新品上市</div>
+        <div class="h-sub">
+          2026.06 – 08（夏季三個月長線）　|　四大主力品牌防曬 /
+          控油新品　|　預估營業額 NT$ 80 – 120 萬
+        </div>
+
+        <div class="body-area">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 12px;
+            "
+          >
+            <div class="ov-card">
+              <div class="num">客群</div>
+              <h4 style="font-size: 14px">25–40 女性</h4>
+              <p style="font-size: 11px">戶外族、夏季戶外活動、敏感肌</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主檔期</div>
+              <h4 style="font-size: 14px">6 月起夏季長線</h4>
+              <p style="font-size: 11px">跨 618、七夕高峰，三個月推進</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主打品項</div>
+              <h4 style="font-size: 14px">防曬 / 控油 / 抗汗</h4>
+              <p style="font-size: 11px">四大品牌新品同步上架</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">預算強度</div>
+              <h4 style="font-size: 14px">中 / 15–30 萬</h4>
+              <p style="font-size: 11px">
+                攝影、商品頁、試用品（不含 618 廣告）
+              </p>
+            </div>
+          </div>
+
+          <div
+            style="
+              font-size: 13px;
+              color: var(--primary);
+              font-weight: 600;
+              margin: 18px 0 10px;
+              letter-spacing: 0.5px;
+            "
+          >
+            執行時程（4 階段）
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                4/15 – 5/15
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                籌備期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                產品 SKU 確認、新品試用品準備、攝影規劃、定價策略
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                5/15 – 6/1
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                製作期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                產品攝影、商品頁製作、銷售素材、KOC 試用品寄送
+              </div>
+            </div>
+            <div
+              style="
+                background: #fbe9e5;
+                border-top: 3px solid var(--highlight);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--highlight);
+                  margin-bottom: 4px;
+                "
+              >
+                6/1 – 6/15
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                上架期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                全通路同步上架、KOC 試用發文 10 篇、LINE 推播
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                6/15 – 8/31
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                銷售期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                線下快閃同步推、夏季長線銷售、KOC 第二波
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 14px;
+              margin-top: 18px;
+            "
+          >
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線上動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                官網 + 蝦皮 + momo + LINE 禮物（全通路同步上架）+ 商品頁優化 +
+                試用包索取活動
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線下動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                台中中友 / 新板誠品 / ATT / SOGO
+                全部主推夏日新品（六場百貨快閃同步）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">14 / 21</div>
+      </section>
+
+      <!-- p15 七夕行銷活動 Rundown -->
+      <section class="slide" id="sqixi">
+        <div class="h-eyebrow">行銷活動 Rundown</div>
+        <div class="h-title">七夕情人節</div>
+        <div class="h-sub">
+          2026.08.10 – 08.25（七夕 8/19）　|　官網七夕專區 +
+          雙快閃　|　預估營業額 NT$ 80 – 120 萬
+        </div>
+
+        <div class="body-area">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 12px;
+            "
+          >
+            <div class="ov-card">
+              <div class="num">客群</div>
+              <h4 style="font-size: 14px">22–35 女性</h4>
+              <p style="font-size: 11px">情侶、送禮族、IP 聯名愛好者</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主檔期</div>
+              <h4 style="font-size: 14px">官網七夕專區</h4>
+              <p style="font-size: 11px">
+                蝦皮七夕同步 / SOGO + 南西小仙島雙快閃
+              </p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主打品項</div>
+              <h4 style="font-size: 14px">唇釉 + 防曬 / 控油</h4>
+              <p style="font-size: 11px">情侶限定組合、禮盒包裝</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">預算強度</div>
+              <h4 style="font-size: 14px">中高 / 30–50 萬</h4>
+              <p style="font-size: 11px">
+                官網廣告增量 + SOGO / 南西兩場場佈分攤
+              </p>
+            </div>
+          </div>
+
+          <div
+            style="
+              font-size: 13px;
+              color: var(--primary);
+              font-weight: 600;
+              margin: 18px 0 10px;
+              letter-spacing: 0.5px;
+            "
+          >
+            執行時程（4 階段）
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                7/19 – 8/2
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                籌備期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                限定組合企劃、SOGO + 南西小仙島場佈設計、商談聯名細節
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                8/3 – 8/16
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                預熱期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                限定組合上架、KOC 鋪文 15 篇、LINE 禮物七夕專區
+              </div>
+            </div>
+            <div
+              style="
+                background: #fbe9e5;
+                border-top: 3px solid var(--highlight);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--highlight);
+                  margin-bottom: 4px;
+                "
+              >
+                8/17 – 8/21
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                執行期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                SOGO 七夕快閃、南西小仙島聯名快閃、線上集中投放
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                8/22 – 8/25
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                收尾期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                成效收集、IG 限動分享統整、banner 改下檔
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 14px;
+              margin-top: 18px;
+            "
+          >
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線上動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                蝦皮七夕 + LINE 禮物七夕（情侶限定組）+ IG 抽獎曬恩愛 + 蝦皮直播
+                + 官網七夕專區
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線下動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                忠孝 SOGO 七夕主題快閃（Forment、OBgE 唇釉主推）+ 南西誠品 ×
+                小仙島 IP 聯名快閃（雙快閃同月）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">15 / 21</div>
+      </section>
+
+      <!-- p16 周年慶行銷活動 Rundown -->
+      <section class="slide" id="sanniv">
+        <div class="h-eyebrow">行銷活動 Rundown</div>
+        <div class="h-title">百貨周年慶</div>
+        <div class="h-sub">
+          2026.10.01 – 11.09　|　官網週年慶 +
+          百貨周年慶（10/16–11/9）　|　預估營業額 NT$ 100 – 150 萬
+        </div>
+
+        <div class="body-area">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 12px;
+            "
+          >
+            <div class="ov-card">
+              <div class="num">客群</div>
+              <h4 style="font-size: 14px">25–50 女性</h4>
+              <p style="font-size: 11px">會員核心、消費力高、百貨忠誠客</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主檔期</div>
+              <h4 style="font-size: 14px">官網週年慶</h4>
+              <p style="font-size: 11px">百貨周年慶 10/16 + ATT 持續</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">主打品項</div>
+              <h4 style="font-size: 14px">換季保養 / 滋潤</h4>
+              <p style="font-size: 11px">純淨溫和系列、保濕主推</p>
+            </div>
+            <div class="ov-card">
+              <div class="num">預算強度</div>
+              <h4 style="font-size: 14px">中 / 30–50 萬</h4>
+              <p style="font-size: 11px">官網廣告 + VIP 預購禮 + 限定組合</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              font-size: 13px;
+              color: var(--primary);
+              font-weight: 600;
+              margin: 18px 0 10px;
+              letter-spacing: 0.5px;
+            "
+          >
+            執行時程（4 階段）
+          </div>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                9/1 – 9/15
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                籌備期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                周年慶限定組合企劃、VIP 預購名單、會員 EDM 名單建置
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                9/16 – 9/30
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                預熱期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                限定組合上架、VIP 預購開放、廣告預熱、KOC 鋪文
+              </div>
+            </div>
+            <div
+              style="
+                background: #fbe9e5;
+                border-top: 3px solid var(--highlight);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--highlight);
+                  margin-bottom: 4px;
+                "
+              >
+                10/1 – 11/9
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                執行期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                百貨周年慶 + ATT 持續、官網周年慶、蝦皮 / momo 同步
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border-top: 3px solid var(--primary-light);
+                border-radius: 6px;
+                padding: 14px;
+              "
+            >
+              <div
+                style="
+                  font-family: &quot;Inter&quot;, sans-serif;
+                  font-size: 11px;
+                  font-weight: 700;
+                  color: var(--primary);
+                  margin-bottom: 4px;
+                "
+              >
+                11/10 – 11/15
+              </div>
+              <div
+                style="
+                  font-size: 13px;
+                  font-weight: 700;
+                  color: var(--primary-dark);
+                  margin-bottom: 6px;
+                "
+              >
+                收尾期
+              </div>
+              <div
+                style="
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.55;
+                "
+              >
+                成效收集、結案分析、雙 11 預熱銜接
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 14px;
+              margin-top: 18px;
+            "
+          >
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線上動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                官網周年慶 banner + 蝦皮周年慶 + momo 周年慶 + 會員 VIP 加碼券 +
+                LINE 禮物周年慶
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--bg-soft);
+                border-radius: 8px;
+                padding: 14px 18px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  font-weight: 600;
+                  margin-bottom: 8px;
+                "
+              >
+                線下動作
+              </div>
+              <div
+                style="font-size: 12px; color: var(--text); line-height: 1.7"
+              >
+                台北 ATT 持續（已進場）+ 中友 / 新板（如延伸）+ 周年慶限定 VIP
+                預購活動
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">16 / 21</div>
+      </section>
+
+      <!-- p17 會員與私域 -->
+      <section class="slide" id="s11">
+        <div class="h-eyebrow">會員與私域經營</div>
+        <div class="h-title">LINE 社群、LINE 官方帳號與官網會員系統</div>
+        <div class="h-sub">
+          三大主軸：高黏度社群、訊息推播、會員分級　|　以購買行為為基礎進行分眾
+        </div>
+
+        <div class="body-area">
+          <div class="crm-diagram">
+            <div class="crm-block">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  margin-bottom: 14px;
+                "
+              >
+                <div>
+                  <h4>LINE 社群與 LINE 官方帳號</h4>
+                  <div class="desc">高黏度社群 + 廣播分眾推播 雙軌經營</div>
+                </div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 32px;
+                    font-weight: 700;
+                    color: var(--primary);
+                  "
+                >
+                  +2<small style="font-size: 14px">萬好友</small>
+                </div>
+              </div>
+              <ul class="crm-list">
+                <li>
+                  <span class="num">1</span
+                  ><span
+                    >LINE
+                    社群（OpenChat）：核心粉專屬群組、新品搶先看、限定優惠碼</span
+                  >
+                </li>
+                <li>
+                  <span class="num">2</span
+                  ><span
+                    >LINE 官方帳號加好友：發送 NT$ 50 折抵券與 7ml
+                    旅行裝兌換</span
+                  >
+                </li>
+                <li>
+                  <span class="num">3</span
+                  ><span
+                    >分眾推播：依購買行為打標（敏感肌、男士線、節慶送禮）</span
+                  >
+                </li>
+                <li>
+                  <span class="num">4</span
+                  ><span>未回購會員自動推播：30 / 60 / 90 天三段召回券</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="crm-block">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  margin-bottom: 14px;
+                "
+              >
+                <div>
+                  <h4>官網會員等級制度</h4>
+                  <div class="desc">
+                    免費註冊即享 100 元購物金　|　依官網現行制度
+                  </div>
+                </div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 32px;
+                    font-weight: 700;
+                    color: var(--primary);
+                  "
+                >
+                  3,000<small style="font-size: 14px">名會員</small>
+                </div>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: repeat(3, 1fr);
+                  gap: 10px;
+                  margin-top: 6px;
+                "
+              >
+                <div
+                  style="
+                    text-align: center;
+                    padding: 14px 8px;
+                    background: var(--bg-soft);
+                    border-radius: 6px;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: 13px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    一般會員
+                  </div>
+                  <div
+                    style="
+                      font-size: 10px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    免費註冊（永久）
+                  </div>
+                  <div
+                    style="
+                      font-size: 10px;
+                      color: var(--text-soft);
+                      margin-top: 2px;
+                    "
+                  >
+                    生日購物金 100 元
+                  </div>
+                </div>
+                <div
+                  style="
+                    text-align: center;
+                    padding: 14px 8px;
+                    background: var(--primary-light);
+                    border-radius: 6px;
+                    color: white;
+                  "
+                >
+                  <div style="font-size: 13px; font-weight: 700">VIP</div>
+                  <div style="font-size: 10px; margin-top: 4px; opacity: 0.85">
+                    年累積 $5,000（一年期）
+                  </div>
+                  <div style="font-size: 10px; opacity: 0.85; margin-top: 2px">
+                    全單 9.5 折／生日 200
+                  </div>
+                </div>
+                <div
+                  style="
+                    text-align: center;
+                    padding: 14px 8px;
+                    background: var(--primary);
+                    border-radius: 6px;
+                    color: white;
+                  "
+                >
+                  <div style="font-size: 13px; font-weight: 700">VVIP</div>
+                  <div style="font-size: 10px; margin-top: 4px; opacity: 0.85">
+                    年累積 $8,000（一年期）
+                  </div>
+                  <div style="font-size: 10px; opacity: 0.85; margin-top: 2px">
+                    全單 9 折／生日 300
+                  </div>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 14px;
+                  font-size: 11px;
+                  color: var(--text-soft);
+                  line-height: 1.6;
+                "
+              >
+                點數規則：消費 100 元 = 1 點，滿 $99 可折抵無上限　|　每月 10 日
+                MIVUE Day 會員限定特價
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">17 / 21</div>
+      </section>
+
+      <!-- p12 韓國案例 -->
+      <section class="slide" id="s12">
+        <div class="h-eyebrow">韓國市場參考案例</div>
+        <div class="h-title">五個近期具代表性的快閃案例</div>
+        <div class="h-sub">
+          案例擷取自 2025 年韓國 K-beauty 快閃市場，作為本次規劃之參考依據
+        </div>
+
+        <div class="body-area">
+          <div class="case-grid">
+            <div class="case-card featured">
+              <div class="src">OBgE 韓國原版</div>
+              <h5>Pore Zero × 一日店長</h5>
+              <div class="takeaway">
+                毛孔保養五站試用、限量贈品、男藝人現場活動。為 MIVUE
+                自家代理品牌，可作為主要參考。
+              </div>
+            </div>
+            <div class="case-card">
+              <div class="src">메디큐브 성수</div>
+              <h5>實驗室視覺與美容儀器</h5>
+              <div class="takeaway">
+                450 ㎡ 雙層空間、開幕一個月一萬五千人到店、外籍消費者比例約
+                50%。
+              </div>
+            </div>
+            <div class="case-card">
+              <div class="src">토리든 커넥트</div>
+              <h5>百分百中獎扭蛋與咖啡店</h5>
+              <div class="takeaway">
+                入店第一動作為加好友、抽扭蛋皆有獎。常設咖啡店搭配限定飲料。
+              </div>
+            </div>
+            <div class="case-card">
+              <div class="src">롬앤 핑크 오피스</div>
+              <h5>全色號試色牆</h5>
+              <div class="takeaway">
+                350 個唇彩色號試色站、滿額贈品分四階段（1、3、5、10 萬韓元）。
+              </div>
+            </div>
+            <div class="case-card">
+              <div class="src">무신사 뷰티 페스타</div>
+              <h5>付費入場 + 大禮包模式</h5>
+              <div class="takeaway">
+                門票韓元 28,000，附價值韓元 48
+                萬等值禮包，用門票機制篩選核心客群。
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 28px;
+              padding: 18px 26px;
+              background: var(--bg-soft);
+              border-radius: 8px;
+            "
+          >
+            <div
+              style="
+                font-size: 12px;
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 10px;
+              "
+            >
+              五項共通設計要素
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 14px;
+                font-size: 12px;
+                color: var(--text);
+                line-height: 1.5;
+              "
+            >
+              <div><strong>單線動線設計</strong><br />進場至結帳一條線</div>
+              <div><strong>IP 或藝人聯名</strong><br />提升開幕話題</div>
+              <div><strong>客製 DIY 體驗</strong><br />促進社群擴散</div>
+              <div><strong>加好友抽獎</strong><br />入場必經動作</div>
+              <div><strong>實驗室視覺</strong><br />白色與金屬質感</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">活動執行</div>
+        <div class="pagenum">18 / 21</div>
+      </section>
+
+      <!-- p13 預算規劃 -->
+      <section class="slide" id="s13">
+        <div class="h-eyebrow">預算規劃</div>
+        <div class="h-title">年度行銷預算 NT$ 500 萬</div>
+        <div class="h-sub">
+          分為線上廣告、KOL 與 KOC、線下快閃、會員系統四大類
+        </div>
+
+        <div class="body-area">
+          <div class="budget-layout">
+            <div>
+              <div class="donut">
+                <div class="donut-center">
+                  <div class="total">500<small>萬</small></div>
+                  <div class="lbl">年度預算</div>
+                </div>
+              </div>
+            </div>
+            <div class="legend">
+              <div class="legend-row">
+                <div class="swatch" style="background: var(--primary)"></div>
+                <div class="name">
+                  線上廣告投放<small
+                    >廣告代理商月費 + 大檔期 Meta、Google、蝦皮 CPAS 增量</small
+                  >
+                </div>
+                <div class="val">32% / 210 萬</div>
+              </div>
+              <div class="legend-row">
+                <div
+                  class="swatch"
+                  style="background: var(--primary-mid)"
+                ></div>
+                <div class="name">
+                  KOL 與 KOC 矩陣<small
+                    >腰部 KOL + 微網紅 KOC 矩陣 + 試用素人配置</small
+                  >
+                </div>
+                <div class="val">22% / 110 萬</div>
+              </div>
+              <div class="legend-row">
+                <div
+                  class="swatch"
+                  style="background: var(--primary-light)"
+                ></div>
+                <div class="name">
+                  線下七場快閃<small
+                    >含中山旗艦店金娜妍見面會（80–120 萬）</small
+                  >
+                </div>
+                <div class="val">36% / 180 萬</div>
+              </div>
+              <div class="legend-row">
+                <div class="swatch" style="background: var(--accent)"></div>
+                <div class="name">
+                  私域與素材製作<small
+                    >LINE 社群、LINE 官方帳號訊息費、KV
+                    拍攝後製、會員贈品</small
+                  >
+                </div>
+                <div class="val">10% / 50 萬</div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="margin-top: 14px; font-size: 11px; color: var(--text-soft)"
+          >
+            備註：以 NT$ 500 萬為規劃基準（不含 SHOPLINE
+            平台月費與金流手續費等雜費）。線下單場成本介於 NT$ 30 萬至 120
+            萬之間。
+          </div>
+        </div>
+
+        <div class="chapter-tag">預算與效益</div>
+        <div class="pagenum">19 / 21</div>
+      </section>
+
+      <!-- p14 預估效益 -->
+      <section class="slide" id="s14">
+        <div class="h-eyebrow">預估效益</div>
+        <div class="h-title">年度預估營業額 NT$ 1,500 萬</div>
+        <div class="h-sub">行銷投入 NT$ 500 萬，預估投資報酬率 3.0 倍</div>
+
+        <div class="body-area">
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 24px;
+              margin-top: 8px;
+            "
+          >
+            <div
+              style="
+                background: var(--white);
+                border-radius: 10px;
+                padding: 26px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  letter-spacing: 1px;
+                  font-weight: 600;
+                  margin-bottom: 16px;
+                "
+              >
+                營業額拆分
+              </div>
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-end;
+                  margin-bottom: 18px;
+                "
+              >
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 44px;
+                    font-weight: 700;
+                    color: var(--primary);
+                    line-height: 1;
+                  "
+                >
+                  1,500<small
+                    style="font-size: 20px; color: var(--primary-light)"
+                    >萬</small
+                  >
+                </div>
+                <div style="font-size: 13px; color: var(--text-soft)">
+                  年度總營業額
+                </div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 10px">
+                <div>
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      font-size: 13px;
+                      margin-bottom: 4px;
+                    "
+                  >
+                    <span style="color: var(--text)">線上五通路</span
+                    ><span style="color: var(--primary); font-weight: 600"
+                      >500 萬 / 33%</span
+                    >
+                  </div>
+                  <div
+                    style="
+                      height: 8px;
+                      background: var(--bg-soft);
+                      border-radius: 4px;
+                      overflow: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 33%;
+                        height: 100%;
+                        background: var(--primary);
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      font-size: 13px;
+                      margin-bottom: 4px;
+                    "
+                  >
+                    <span style="color: var(--text)">線下七場快閃</span
+                    ><span style="color: var(--primary); font-weight: 600"
+                      >1,000 萬 / 67%</span
+                    >
+                  </div>
+                  <div
+                    style="
+                      height: 8px;
+                      background: var(--bg-soft);
+                      border-radius: 4px;
+                      overflow: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 67%;
+                        height: 100%;
+                        background: var(--primary-light);
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              style="
+                background: var(--white);
+                border-radius: 10px;
+                padding: 26px;
+              "
+            >
+              <div
+                style="
+                  font-size: 12px;
+                  color: var(--primary);
+                  letter-spacing: 1px;
+                  font-weight: 600;
+                  margin-bottom: 16px;
+                "
+              >
+                主要指標
+              </div>
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"
+              >
+                <div
+                  style="padding: 14px 0; border-bottom: 1px solid var(--line)"
+                >
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    +100%
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    營業額成長（vs 月均基準）
+                  </div>
+                </div>
+                <div
+                  style="padding: 14px 0; border-bottom: 1px solid var(--line)"
+                >
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    3.0<small style="font-size: 16px">x</small>
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    投資報酬率
+                  </div>
+                </div>
+                <div
+                  style="padding: 14px 0; border-bottom: 1px solid var(--line)"
+                >
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    +2<small style="font-size: 16px">萬</small>
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    LINE 好友淨增
+                  </div>
+                </div>
+                <div
+                  style="padding: 14px 0; border-bottom: 1px solid var(--line)"
+                >
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    5<small style="font-size: 16px">萬</small>
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    線下到店人流
+                  </div>
+                </div>
+                <div style="padding: 14px 0">
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    3,000
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    官網會員人數
+                  </div>
+                </div>
+                <div style="padding: 14px 0">
+                  <div
+                    style="
+                      font-family: &quot;Inter&quot;, sans-serif;
+                      font-size: 28px;
+                      font-weight: 700;
+                      color: var(--primary-dark);
+                    "
+                  >
+                    50<small style="font-size: 16px">萬</small>
+                  </div>
+                  <div
+                    style="
+                      font-size: 11px;
+                      color: var(--text-soft);
+                      margin-top: 4px;
+                    "
+                  >
+                    媒體總曝光
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 18px;
+              padding: 14px 22px;
+              background: var(--bg-soft);
+              border-radius: 6px;
+              font-size: 12px;
+              color: var(--text-soft);
+            "
+          >
+            <strong>內容產出：</strong>新聞稿 15 篇、KOL 與 KOC 內容合計 120
+            篇、消費者社群分享（IG、Threads、Dcard）2,000 篇以上
+          </div>
+        </div>
+
+        <div class="chapter-tag">預算與效益</div>
+        <div class="pagenum">20 / 21</div>
+      </section>
+
+      <!-- p15 風險與後續行動 -->
+      <section class="slide" id="s15">
+        <div class="h-eyebrow">執行風險與後續行動</div>
+        <div class="h-title">五項風險與三十日內啟動事項</div>
+        <div class="h-sub">
+          主要風險與緩解方向，以及本份規劃通過後須優先啟動的事項
+        </div>
+
+        <div class="body-area">
+          <div class="risk-grid">
+            <div class="risk-card">
+              <h5>一、代言人合約與肖像權</h5>
+              <p>
+                所有素材使用前須向韓國 Round Lab 總部書面確認；建立內部素材使用
+                SOP
+              </p>
+            </div>
+            <div class="risk-card">
+              <h5>二、線下快閃單場成本</h5>
+              <p>
+                單場成本介於 NT$ 30 至 200 萬，建議於官網、蝦皮、momo
+                銷售三個月後再評估擴大檔期
+              </p>
+            </div>
+            <div class="risk-card">
+              <h5>三、韓妝市場競爭情勢</h5>
+              <p>
+                多家韓妝品牌已於台灣百貨快閃，需強化代言人活動與線下體驗差異性
+              </p>
+            </div>
+            <div class="risk-card">
+              <h5>四、LINE 推播訊息成本</h5>
+              <p>
+                透過分眾標籤與推播頻率控管，將平均單則訊息成本控制於 NT$ 0.5 內
+              </p>
+            </div>
+            <div class="risk-card" style="grid-column: span 2">
+              <h5>五、金娜妍代言公開資訊待確認</h5>
+              <p>
+                研究員回報目前公開資料尚未直接顯示金娜妍與 Roundlab
+                之代言新聞稿；於對外發布前須再次與韓國 Round Lab
+                雙方確認台灣使用權細節與發布時程
+              </p>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 24px;
+              background: var(--primary);
+              color: var(--white);
+              border-radius: 10px;
+              padding: 22px 28px;
+            "
+          >
+            <div
+              style="
+                font-size: 12px;
+                letter-spacing: 1px;
+                color: var(--accent-soft);
+                font-weight: 600;
+                margin-bottom: 14px;
+              "
+            >
+              三十日內啟動事項
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 14px;
+              "
+            >
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    color: var(--accent-soft);
+                    font-weight: 600;
+                  "
+                >
+                  05.15
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-top: 4px;
+                    line-height: 1.5;
+                  "
+                >
+                  代言人合約完成、棚拍腳本定案
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    color: var(--accent-soft);
+                    font-weight: 600;
+                  "
+                >
+                  05.30
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-top: 4px;
+                    line-height: 1.5;
+                  "
+                >
+                  LINE 官方帳號加好友送券機制上線
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    color: var(--accent-soft);
+                    font-weight: 600;
+                  "
+                >
+                  06.01
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-top: 4px;
+                    line-height: 1.5;
+                  "
+                >
+                  官網會員系統建置完成
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    color: var(--accent-soft);
+                    font-weight: 600;
+                  "
+                >
+                  06.15
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-top: 4px;
+                    line-height: 1.5;
+                  "
+                >
+                  百貨快閃場地評估與商談啟動
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    font-family: &quot;Inter&quot;, sans-serif;
+                    font-size: 11px;
+                    color: var(--accent-soft);
+                    font-weight: 600;
+                  "
+                >
+                  07.01
+                </div>
+                <div
+                  style="
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-top: 4px;
+                    line-height: 1.5;
+                  "
+                >
+                  主視覺棚拍執行與素材發布
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-tag">後續行動</div>
+        <div class="pagenum">21 / 21</div>
+      </section>
+    </div>
+
+    <script>
+      function goto(n) {
+        let id;
+        if (n === "rd") id = "srd";
+        else if (n === "ms") id = "smilestones";
+        else if (n === "618") id = "s618";
+        else if (n === "summer") id = "ssummer";
+        else if (n === "qixi") id = "sqixi";
+        else if (n === "anniv") id = "sanniv";
+        else id = "s" + n;
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      let currentPage = 1;
+      document.addEventListener("keydown", function (e) {
+        if (
+          e.key === "ArrowDown" ||
+          e.key === "PageDown" ||
+          e.key === "ArrowRight"
+        ) {
+          if (currentPage < 15) {
+            currentPage++;
+            goto(currentPage);
+          }
+          e.preventDefault();
+        } else if (
+          e.key === "ArrowUp" ||
+          e.key === "PageUp" ||
+          e.key === "ArrowLeft"
+        ) {
+          if (currentPage > 1) {
+            currentPage--;
+            goto(currentPage);
+          }
+          e.preventDefault();
+        }
+      });
+    </script>
+  </body>
+</html>
